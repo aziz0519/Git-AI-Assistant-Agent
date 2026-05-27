@@ -4,7 +4,7 @@ import os
 from langchain_openai import ChatOpenAI, OpenAIEmbeddings
 from langchain_astradb import AstraDBVectorStore
 from langchain.agents import create_tool_calling_agent, AgentExecutor
-from langchain.tools.retriever import create_retriever_tool
+from langchain_core.tools.retriever import create_retriever_tool
 from langchain import hub
 from github import fetch_github_issues
 from note import note_tool
